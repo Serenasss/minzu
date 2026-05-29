@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Migrations - keep the versions directory but ignore individual version files
+migrations/versions/*
+!migrations/versions/.gitkeep
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
